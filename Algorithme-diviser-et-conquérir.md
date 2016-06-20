@@ -1,1 +1,0 @@
-# Algorithme diviser et conquérir
