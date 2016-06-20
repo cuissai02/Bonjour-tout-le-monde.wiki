@@ -1,1 +1,15 @@
 # algorithmes gloutons
+
+## problème "optimiser le nombre de plein d'essence sur un trajet"
+
+## problème "regrouper par tranche un nombre d'objet pour optimiser le regroupement"
+
+## problème "optimiser le poids d'un sac à dos en fonction du poids des objets et de leur apport énergétique"
+Maximiser la valeur énergétique avec une restriction sur le poids total
+Exemple:
+tableau|objet1|objet2|objet3|
+______________________________
+prix|28€|12€|8€|
+______________________________
+poids|4|3|2|
+______________________________
