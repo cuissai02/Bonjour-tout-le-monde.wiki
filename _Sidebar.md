@@ -1,5 +1,5 @@
-* Algorithmes
-      * [Algorithmes glouton](https://github.com/cuissai02/Bonjour-tout-le-monde/wiki/Algorithmes)
+* Algorithmes les outils
+      * [Algorithmes gloutons](https://github.com/cuissai02/Bonjour-tout-le-monde/wiki/Algorithmes-gloutons)
       * test12
 * test2
       1. test21
