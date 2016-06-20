@@ -13,3 +13,9 @@ Exemple:
 |prix|28€|12€|8€|
 |poids|4|3|2|
 
+| Header 1       |      2 tête     |    tête 3 |
+| ------------- |: -------------: | ---------: |
+| 1 en ligne       |         1         |       valeur |
+| Ligne 2         |         2         |       valeur |
+| 3 en ligne       |         3         |       valeur |
+
