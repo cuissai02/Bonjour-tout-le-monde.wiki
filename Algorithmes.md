@@ -1,1 +1,0 @@
-# Principes d'algorithmique
