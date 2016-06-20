@@ -8,9 +8,9 @@
 Maximiser la valeur énergétique avec une restriction sur le poids total
 Exemple:
 ------------------------------
-tableau|objet1|objet2|objet3|
+|tableau|objet1|objet2|objet3|
 ------------------------------
-prix|28€|12€|8€|
+|prix|28€|12€|8€|
 ------------------------------
-poids|4|3|2|
+|poids|4|3|2|
 ------------------------------
