@@ -21,6 +21,11 @@ Exemple:
 > <p> Algorithme: tant que notre sac à dos n'est pas plein choisir l'objet i avec v&#x2071;/w&#x2071; maximum puis prendre tout l'objet si il rentre dans le sac sans restriction de poids, sinon prendre la fraction respectant la restriction, puis retourner le montant de la valeur totale en fonction des fractions d'objet utilisée.</p>
 
 <pre>
+<strong>entrée: </strong> les poids w&#x2081;,...,w&#x2099; et valeurs v&#x2081;,...,v&#x2099; de n objets et la capacité W du sac à dos.
+<strong>sortie: </strong> la valeur totale maximum de fraction d'objet qui entre dans le sac à dos de capacité W.
+</pre>
+
+<pre>
 <strong>SacADos(W,w&#x2081;,v&#x2081;...,w&#x2099;,v&#x2099;)</strong>
 A &#x2190; [0,0,....,0], V &larr; 0
 répéter n fois:
