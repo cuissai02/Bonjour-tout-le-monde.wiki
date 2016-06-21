@@ -49,6 +49,6 @@ Sinon (K &lt; A[bas]) le résultat est bas - 1. <i>Si la cle est inférieur au b
 <strong>RechercheBinaire(A, bas, haut, K)</strong>
 si haut &lt; bas:
     retourner bas - 1
-mid &larr; &lfloor; bas + (haut - bas)/2 &rfloor;
+mid &larr; &lfloor;bas + (haut - bas)/2&rfloor; <i> partie entière basse</i>
 retourner Non_trouvé
 </pre>
