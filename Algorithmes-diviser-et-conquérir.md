@@ -2,11 +2,14 @@
 
 ## Règles
 On divise un problème en sous problèmes de même type (on divise un carré en carré pas en triangle), et ces sous problèmes ne doivent pas se chevaucher. C'est une solution récursive qui combine les différents résultats.
+## Sommaire
+[Recherche linéaire](#Recherche linéaire)  
+[Recherche binaire](#Recherche binaire)  
+[Multiplication polynomiale](#Multiplication polynomiale)  
 
-## Introduction
-### Recherche linéaire sur un tableau non trié
+### <a id="Recherche linéaire"></a> Recherche linéaire sur un tableau non trié 
 
-<strong>entrée: </strong> un tableau A avec n éléments, une clé K.
+<strong>entrée: </strong> un tableau A avec n éléments, une clé K.  
 <strong>sortie: </strong> un indice i lorsque A[i] = K, si i n'existe pas "Non_trouvé". 
 L'indice tient compte du fait qu'il peut y avoir des doublons.
 
@@ -32,12 +35,12 @@ pour i allant de bas à haut:
 retourner Non_trouvé
 </pre>
 
-### Accélération avec une recherche binaire
+### <a id="Recherche binaire"></a>Accélération avec une recherche binaire
 
 <strong>entrée: </strong> un tableau A trié [bas,...,haut]. Un tableau monotone croissant, comme un dictionnaire.(&forall; bas &le; i &lt;  haut : A[i] &le; A[i+1]).  
 une clé K.  
 <strong>sortie: </strong> un indice i (bas &le; i &le; haut) quand A[i] = K. <i>il peut y avoir des doublons</i>  
-Sinon le plus grand indice i quand A[i] &lt; K. <i>Permet de définir un indice d'insertion possible. Donne haut pour tout ce qui est supérieur au haut</i>  
+Sinon le plus grand indice i quand A[i] &lt; K. <i>Définir un indice d'insertion possible. Donne haut pour tout ce qui est supérieur au haut</i>  
 Sinon (K &lt; A[bas]) le résultat est bas - 1. <i>Si la cle est inférieur au bas du tableau.</i>  
   
 <pre>
@@ -70,24 +73,48 @@ tant que bas &le; haut:
 retourner bas - 1 <i>on a pas trouvé K dans le tableau</i>
 </pre>
 
-## Multiplication polynomiale
+## <a id="Multiplication polynomiale"></a> Multiplication polynomiale
 
 On prend deux polynômes et on les multiplie ensembles
 Example  
-A(x) = 3x<SUP>2</SUP> + 2x + 5  
-B(x) = 5x<SUP>2</SUP> + x + 2  
-A(x)B(x) = 15x<SUP>4</SUP> + 13x<SUP>3</SUP> + 33x<SUP>2</SUP> + 9x + 10  
+A(x) = 3x<sup>2</sup> + 2x + 5  
+B(x) = 5x<sup>2</sup> + x + 2  
+A(x)B(x) = 15x<sup>4</sup> + 13x<sup>3</sup> + 33x<sup>2</sup> + 9x + 10  
 
 <strong>entrée:</strong> 2 polynomes de degrés n-1  
 a<sub>n−1</sub>x<sup>n−1</sup> + a<sub>n−2</sub>x<sup>n−2</sup> + · · · + a<sub>1</sub>x + a<sub>0</sub>  
-b<sub>n−1</sub>x<sup>n−1</sup> + bn−2xn−2 + · · · + b<sub>1</sub>x + b<sub>0</sub>  
-Output: The product polynomial:  
-c2n−2x2n−2 + c2n−3x2n−3 + · · · + c<sub>1</sub>x + c0  
-where:  
-c2n−2 = an−1bn−1  
-c2n−3 = an−1bn−2 + an−2bn−1  
+b<sub>n−1</sub>x<sup>n−1</sup> + b<sub>n−2</sub>x<sup>n−2</sup>n−2 + · · · + b<sub>1</sub>x + b<sub>0</sub>  
+<strong>sortie:</strong> Le produit polynomial:  
+c<sub>2n−2</sub>x<sup>2n−2</sup> + c<sub>2n−3</sub>x<sup>2n−3</sup> + · · · + c<sub>1</sub>x + c<sub>0</sub>  
+avec:  
+c<sub>2n−2</sub> = a<sub>n−1</sub> b<sub>n−1</sub>  
+c<sub>2n−3</sub> = (a<sub>n−1</sub> b<sub>n−2</sub>) + (a<sub>n−2</sub> b<sub>n−1</sub>)  
 ...  
-c2 = a2b<sub>0</sub> + a<sub>1</sub>b<sub>1</sub> + a<sub>0</sub>b2  
-c<sub>1</sub> = a<sub>1</sub>b<sub>0</sub> + a0b<sub>1</sub>  
-c0 = a<sub>0</sub>b<sub>0</sub>  
-  
+c<sub>2</sub> = a<sub>2</sub>b<sub>0</sub> + a<sub>1</sub>b<sub>1</sub> + a<sub>0</sub>b<sub>2</sub>  
+c<sub>1</sub> = a<sub>1</sub>b<sub>0</sub> + a<sub>0</sub>b<sub>1</sub>  
+c<sub>0</sub> = a<sub>0</sub>b<sub>0</sub>  
+
+Example
+n = 3, A = (3, 2, 5), B = (5, 1, 2)  
+A(x) = 3x<sup>2</sup> + 2x + 5  
+B(x) = 5x<sup>2</sup> + x + 2  
+A(x)B(x) = 15x<sup>4</sup> + 13x<sup>3</sup> + 33x<sup>2</sup> + 9x + 10  
+Output: C = (15, 13, 33, 9, 10)  
+
+<pre>
+<strong>ProduitPolynomial(A, B, n)</strong>
+paire ← Tableau[n][n] <i> // tableau des produits deux à deux</i>
+pour i de 0 à n−1:
+    pour j de 0 à n−1:
+        paire[i][j] ← A[i]*B[j]
+produit ← Tableau[2n−1] <i> // tableau de résultats 2n-1 taille du tableau </i>
+pour i de 0 à 2n−2: <i> // 2n-2 index du tableau </i>
+    produit[i] ← 0
+pour i de 0 à n−1:
+    pour j de 0 à n−1:
+        produit[i+j] ← produit[i+j] + paire[i][j]
+retourner produit
+</pre>
+
+<p>Cette algorithme est d'ordre O(n<sup>2</sup>).</p>
+Comme on multiplie toutes les paires deux à deux.
