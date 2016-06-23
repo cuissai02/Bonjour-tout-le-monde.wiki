@@ -4,7 +4,8 @@
 
 Voici quelques liens:
 
-https://spark.apache.org   
+https://spark.apache.org 
+https://parquet.apache.org/    
 http://spark.apache.org/docs/latest/programming-guide.html  
 http://spark.apache.org/docs/latest/api/python/  
 http://spark.apache.org/docs/latest/api/python/pyspark.sql.html   
@@ -34,9 +35,12 @@ https://spark-summit.org/2013/talk/one-platform-for-all-real-time-near-real-time
 https://spark-summit.org/2014/talk/analyzing-endurance-sports-activity-data-with-spark  
 https://spark-summit.org/eu-2015/events/how-spark-enables-the-internet-of-things-efficient-integration-of-multiple-spark-components-for-smart-city-use-cases/  
 https://spark-summit.org/2015/events/recommendations-on-with-spark/  
-http://www.slideshare.net/ydn/december-2013-hug-infinidb-for-hadoop  
-https://parquet.apache.org/  
-  
+hadoop et spark pour travailler sur les données twitter  
+http://www.slideshare.net/ydn/december-2013-hug-infinidb-for-hadoop   
+
+https://databricks.com/ce
+https://databricks.com/blog/2016/05/24/genome-sequencing-in-a-nutshell.html%C2%A0
+
         https://docs.python.org/2.7/contents.html
         http://ai.berkeley.edu/tutorial.html#PythonBasics
         https://www.google.com/chrome/browser/
@@ -60,12 +64,12 @@ https://parquet.apache.org/
         http://aws.amazon.com/s3/
         http://hbase.apache.org/
         https://docs.python.org/2.7/reference/expressions.html#lambda
-        https://databricks.com/ce
+
         https://github.com/caesar0301/awesome-public-datasets
         http://www.ncbi.nlm.nih.gov/pmc/articles/PMC4174913/pdf/big.2014.0020.pdf
         https://data.sfgov.org/
         http://www.sf311.org/
-        https://databricks.com/blog/2016/05/24/genome-sequencing-in-a-nutshell.html%C2%A0
+
         https://github.com/bigdatagenomics/adam
         http://www-01.ibm.com/software/ebusiness/jstart/portfolio/usacycling.html
         https://docs.python.org/2/
