@@ -39,9 +39,9 @@ https://spark-summit.org/2015/events/recommendations-on-with-spark/
 hadoop et spark pour travailler sur les données twitter  
 http://www.slideshare.net/ydn/december-2013-hug-infinidb-for-hadoop   
 
-databricks communauté édition
-https://databricks.com/ce
-https://databricks.com/blog/2016/05/24/genome-sequencing-in-a-nutshell.html%C2%A0
+databricks communauté édition  
+https://databricks.com/ce  
+https://databricks.com/blog/2016/05/24/genome-sequencing-in-a-nutshell.html%C2%A0  
 
 Lien pour librairies python et pyspark  
 https://docs.python.org/2.7/reference/expressions.html#lambda  
@@ -54,6 +54,8 @@ http://pandas.pydata.org/
 http://pandas.pydata.org/pandas-docs/dev/generated/pandas.Series.html  
 http://ai.berkeley.edu/tutorial.html#PythonBasics  
 
+Source d'ensemble de données
+https://github.com/caesar0301/awesome-public-datasets
 
 
         https://www.google.com/chrome/browser/
@@ -72,7 +74,7 @@ http://ai.berkeley.edu/tutorial.html#PythonBasics
         http://hypertable.org/
         http://aws.amazon.com/s3/
         http://hbase.apache.org/
-        https://github.com/caesar0301/awesome-public-datasets
+
         http://www.ncbi.nlm.nih.gov/pmc/articles/PMC4174913/pdf/big.2014.0020.pdf
         https://data.sfgov.org/
         http://www.sf311.org/
