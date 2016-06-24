@@ -1,11 +1,3 @@
-(\\frac{42}{23}\\)
-
-
-** (5a) Gradient descent formula **
-
-You should see a formula on the line below this one: \\[ \scriptsize \mathbf{w}_{i+1} = \mathbf{w}_i - \alpha_i \sum_j (\mathbf{w}_i^\top\mathbf{x}_j  - y_j) \mathbf{x}_j \,.\\]
-
-This formula is included inline with the text and is \\( \scriptsize (\mathbf{w}^\top \mathbf{x} - y) \mathbf{x} \\).
 
 Spark ne comprend pas son propre système d'organisation des fichiers de manière distribuée (le système de fichiers) de sorte qu'il exige une condition par un tiers. Pour cette raison , de nombreux projets Big Data impliquent l' installation de Spark sur le dessus de Hadoop, où des applications avancées d'analyse de Spark peuvent utiliser des données stockées en utilisant le système Hadoop Distributed File (HDFS)
 
