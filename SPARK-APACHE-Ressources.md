@@ -5,8 +5,10 @@
 Voici quelques liens:
 
 https://spark.apache.org  
+https://github.com/apache/spark   
 http://spark.apache.org/community.html  
-https://parquet.apache.org/      
+https://parquet.apache.org/    
+https://spark-packages.org/     
 http://spark.apache.org/docs/latest/programming-guide.html  
 http://spark.apache.org/docs/latest/api/python/  
 http://spark.apache.org/docs/latest/api/python/pyspark.sql.html   
@@ -27,8 +29,8 @@ http://www.slideshare.net/ydn/december-2013-hug-infinidb-for-hadoop
 databricks communauté édition  
 https://databricks.com/ce  
 https://databricks.com/blog/category/engineering  
-https://databricks.com/blog/2016/05/24/genome-sequencing-in-a-nutshell.html%C2%A0  
-
+https://databricks.com/blog/2016/05/24/genome-sequencing-in-a-nutshell.html%C2%A0   
+https://forums.databricks.com/  
 
 Blog Cloudera et IBM   
 http://www.spark.tc/blog/   
@@ -72,3 +74,32 @@ https://github.com/caesar0301/awesome-public-datasets
         https://github.com/bigdatagenomics/adam
         http://www-01.ibm.com/software/ebusiness/jstart/portfolio/usacycling.html
 
+
+        http://spark.meetup.com/ 
+        http://spark.apache.org/community.html
+        http://databricks.com/blog/2014/11/05/spark-officially-sets-a-new-record-in-large-scale-sorting.html
+        http://hortonworks.com/blog/category/spark/
+        http://spark-packages.org/
+        http://www.spark.tc/blog/
+        https://spark.apache.org/docs/latest/
+        http://research.google.com/archive/mapreduce.html
+        https://forums.databricks.com/
+        http://blog.cloudera.com/blog/category/spark/
+        http://ita.ee.lbl.gov/html/contrib/NASA-HTTP.html
+        https://github.com/apache/spark/
+        http://www.jcmit.com/mem2014.htm
+        https://databricks.com/blog/category/engineering
+        https://amplab.cs.berkeley.edu/wp-content/uploads/2015/03/SparkSQLSigmod2015.pdf
+        http://www.cs.berkeley.edu/~matei/papers/2012/nsdi_spark.pdf
+        http://www.cs.berkeley.edu/~matei/papers/2010/hotcloud_spark.pdf
+        https://en.wikipedia.org/wiki/SQL
+        http://sqlzoo.net/
+        http://www.w3schools.com/sql/
+        http://www.sql-tutorial.net/
+        https://www.1keydata.com/sql/sql.html
+        http://www.sqlcourse.com/intro.html
+        http://quickbase.intuit.com/articles/ultimate-web-guide-to-sql-database-language
+        http://spark.apache.org/docs/latest/sql-programming-guide.html#compatibility-with-apache-hive
+        https://en.wikipedia.org/wiki/Join_(SQL)
+        https://blog.codinghorror.com/a-visual-explanation-of-sql-joins/
+        http://www.w3schools.com/sql/sql_join.asp
