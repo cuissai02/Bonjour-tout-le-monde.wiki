@@ -5,6 +5,7 @@
 Voici quelques liens:
 
 https://spark.apache.org  
+http://spark.apache.org/community.html  
 https://parquet.apache.org/      
 http://spark.apache.org/docs/latest/programming-guide.html  
 http://spark.apache.org/docs/latest/api/python/  
