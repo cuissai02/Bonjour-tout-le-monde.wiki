@@ -18,6 +18,9 @@ https://spark-summit.org/2014/talk/analyzing-endurance-sports-activity-data-with
 https://spark-summit.org/eu-2015/events/how-spark-enables-the-internet-of-things-efficient-integration-of-multiple-spark-components-for-smart-city-use-cases/  
 https://spark-summit.org/2015/events/recommendations-on-with-spark/  
 
+Youtube
+https://www.youtube.com/user/TheApacheSpark  
+
 hadoop et spark pour travailler sur les données twitter  
 http://www.slideshare.net/ydn/december-2013-hug-infinidb-for-hadoop   
 
@@ -26,9 +29,10 @@ https://databricks.com/ce
 https://databricks.com/blog/category/engineering  
 https://databricks.com/blog/2016/05/24/genome-sequencing-in-a-nutshell.html%C2%A0  
 
-Blog Cloudera et IBM  
-http://www.spark.tc/blog/  
-https://blog.cloudera.com/blog/category/spark/  
+
+Blog Cloudera et IBM   
+http://www.spark.tc/blog/   
+https://blog.cloudera.com/blog/category/spark/   
 
 
 Lien pour librairies python et pyspark  
