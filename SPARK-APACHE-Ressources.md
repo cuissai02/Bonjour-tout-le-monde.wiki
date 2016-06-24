@@ -23,7 +23,13 @@ http://www.slideshare.net/ydn/december-2013-hug-infinidb-for-hadoop
 
 databricks communauté édition  
 https://databricks.com/ce  
+https://databricks.com/blog/category/engineering  
 https://databricks.com/blog/2016/05/24/genome-sequencing-in-a-nutshell.html%C2%A0  
+
+Blog Cloudera et IBM  
+http://www.spark.tc/blog/  
+https://blog.cloudera.com/blog/category/spark/  
+
 
 Lien pour librairies python et pyspark  
 https://docs.python.org/2/library/stdtypes.html#dict  
